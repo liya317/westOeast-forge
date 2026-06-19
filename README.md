@@ -22,12 +22,23 @@ westOeast Forge 是由 westOeast 发起的开源项目。我们把多年 B2B 出
 - 希望把 AI 用进 B2B marketing 工作流的从业者
 - 愿意共建出海营销 skills 的开发者、策略人和内容人
 
-## 和《高价值出海》的关系
+## 如何使用一个 Skill
 
-《高价值出海》是 westOeast 方法论的系统化表达。Forge 是这套方法论在 AI 时代的工程化版本。
+每个 skill 是一个独立文件夹，包含 AI 指令、判断规则和脱敏示例。使用前，**下载整个 skill 文件夹**（不只是单个文件）。
 
-- 书回答：我们如何理解 B2B 出海增长。
-- Forge 回答：这些判断如何变成可调用、可复用、可迭代的 AI skills。
+**路径 A：Claude.ai 网页版（无需代码）**
+
+1. 打开 skill 文件夹，复制 `SKILL.md` 的全部内容
+2. 进入 [Claude.ai](https://claude.ai) → 新建或打开一个 Project
+3. 在 Project 的 **Custom Instructions** 里粘贴内容
+4. 在对话框输入你的实际素材，开始使用
+
+**路径 B：Claude Code CLI（开发者）**
+
+1. 把 skill 文件夹复制到 `~/.claude/skills/`
+2. 在终端运行 `claude`，直接调用对应 skill
+
+> Forge skills 不是最终答案，是可复用的判断工作流。输出结果仍需你结合业务场景判断。
 
 ## 三条路径
 
