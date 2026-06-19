@@ -1,0 +1,47 @@
+# Skills
+
+Forge skills 把 B2B 出海营销中的判断，整理为可被 AI 调用的工作流。
+
+## 一个好 Skill 应该是什么
+
+一个 Forge skill 不只是 prompt。它应该包含：
+
+- 适用场景和不适用场景
+- 输入要求
+- 判断规则或方法依据
+- 至少一个脱敏 example
+- 可复用的输出格式
+
+> 🔴 **examples 是红线。** 没有 example 的 skill 等于只交付了 prompt，没交付判断，不予准入。
+
+## 首批 Skills
+
+> ⚠️ 首发清单待定。下表 skill 为**结构示意**，最终 highlight 哪几个，以样例确认后为准。
+> 原则：highlight 的第一个必须判断密度最高、最像 westOeast，而非最通用、最好做。
+
+| Skill | 类型 | 状态 | 入口 |
+|---|---|---|---|
+| Skill Evaluator | 元能力 · 判断密度最高（建议门面） | 占位 | [`skill-evaluator/`](./skill-evaluator/) |
+| LinkedIn Writer | 内容转化 | 占位 | [`linkedin-writer/`](./linkedin-writer/) |
+| Slogan Generator | 判断 / 生产混合 | 占位 | [`slogan-generator/`](./slogan-generator/) |
+
+未进首发的 skill 进入 **Coming next**，不用半成品占据第一屏。
+
+## 提交新 Skill
+
+请复制 [`_template/`](./_template/) 作为起点，并阅读：
+
+- [`../docs/how-to-submit-a-skill.md`](../docs/how-to-submit-a-skill.md)
+- [`../docs/skill-review-standards.md`](../docs/skill-review-standards.md)
+
+## 推荐结构
+
+```text
+skills/<skill-name>/
+├── README.md
+├── SKILL.md
+├── references/
+├── examples/      # 🔴 不可为空
+├── assets/
+└── scripts/       # 可选：有可执行逻辑时才需要
+```
