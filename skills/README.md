@@ -15,18 +15,14 @@ Forge skills 把 B2B 出海营销中的判断，整理为可被 AI 调用的工�
 
 > 🔴 **tests 是红线。** `examples/` 用来展示真实效果，`tests/` 用来验证 skill 是否达标。没有结构化测试的 skill 不予准入。
 
-## 首批 Skills
-
-> ⚠️ 首发清单待定。下表 skill 为**结构示意**，最终 highlight 哪几个，以样例确认后为准。
-> 原则：highlight 的第一个必须判断密度最高、最像 westOeast，而非最通用、最好做。
+## 首批上线 Skills
 
 | Skill | 类型 | 状态 | 入口 |
 |---|---|---|---|
-| Skill Evaluator | 元能力 · 判断密度最高（建议门面） | 占位 | [`skill-evaluator/`](./skill-evaluator/) |
-| LinkedIn Editor | LinkedIn 改写三件套 package | v0.1.0 candidate | [`linkedin-editor/`](./linkedin-editor/) |
+| LinkedIn Editor | LinkedIn 改写三件套 package | v0.1.0 | [`linkedin-editor/`](./linkedin-editor/) |
 | Brand Platform Planning | 品牌平台、campaign proposition 与 slogan routes 规划 | v1.0.1 | [`brand-platform-planning/`](./brand-platform-planning/) |
 
-未进首发的 skill 进入 **Coming next**，不用半成品占据第一屏。
+未进首发的 skill 不放在第一屏；占位或内部测试 skill 不进入本目录展示。
 
 ## 提交新 Skill
 

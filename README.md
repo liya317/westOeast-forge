@@ -26,17 +26,18 @@ westOeast Forge 是由 westOeast 发起的开源项目。我们把多年 B2B 出
 
 每个 skill 是一个可复制使用的工作流包，通常包含 AI 指令、判断规则、测试用例和可选示例。使用前，**下载整个 skill 文件夹或 package 文件夹**（不只是单个文件）。
 
-**路径 A：Claude.ai 网页版（无需代码）**
+**方式 A：Claude.ai / ChatGPT / 其他网页 AI**
 
 1. 打开 skill 文件夹，复制 `SKILL.md` 的全部内容
-2. 进入 [Claude.ai](https://claude.ai) → 新建或打开一个 Project
-3. 在 Project 的 **Custom Instructions** 里粘贴内容；如果该 skill 有 `reference/`，也把相关文件作为 Project knowledge 上传
+2. 新建一个 Project / GPT / 长上下文对话
+3. 把 `SKILL.md` 放进 instructions；如果该 skill 有 `reference/`，也把相关文件作为 knowledge / context 上传
 4. 在对话框输入你的实际素材，开始使用
 
-**路径 B：Claude Code CLI（开发者）**
+**方式 B：Codex / Claude Code / 本地 agent**
 
-1. 把 skill 文件夹或 package 里的子 skill 文件夹复制到 `~/.claude/skills/`
-2. 在终端运行 `claude`，直接调用对应 skill
+1. 把 skill 文件夹或 package 里的子 skill 文件夹放进你的 agent skills 目录
+2. 对 agent 说 `Use <skill-name> ...`
+3. 对于 package 型 skill，例如 `linkedin-editor`，请保留整个 package，或把其中的 companion skills 一起安装
 
 > Forge skills 不是最终答案，是可复用的判断工作流。输出结果仍需你结合业务场景判断。
 
@@ -46,7 +47,9 @@ westOeast Forge 是由 westOeast 发起的开源项目。我们把多年 B2B 出
 |---|---|
 | 理解我们为什么做 Forge | [`MANIFESTO.md`](./MANIFESTO.md) |
 | 阅读核心方法论 | [`methodology/`](./methodology/) |
-| 使用或贡献 skills | [`skills/`](./skills/) |
+| 使用 skills | [`skills/`](./skills/) 和 [`docs/how-to-use-a-skill.md`](./docs/how-to-use-a-skill.md) |
+| 贡献 skills / 查看标准 | [`CONTRIBUTING.md`](./CONTRIBUTING.md)、[`docs/how-to-submit-a-skill.md`](./docs/how-to-submit-a-skill.md)、[`docs/skill-review-standards.md`](./docs/skill-review-standards.md) |
+| 判断公开边界 | [`docs/open-source-boundary.md`](./docs/open-source-boundary.md) |
 
 ## 首批 Skills
 
