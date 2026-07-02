@@ -1,0 +1,17 @@
+adapter:
+  platform: claude
+  entrypoint: SKILL.md
+  companion_skills:
+    - linkedin-editor-writer
+    - linkedin-editor-reviewer
+
+interface:
+  display_name: "LinkedIn Editor"
+  short_description: "Run a writer-reviewer pipeline for source-faithful English LinkedIn posts"
+  default_prompt: "Use the linkedin-editor skill to turn this Chinese B2B source into a reviewed English LinkedIn post."
+
+runtime_notes:
+  - Read SKILL.md first, then load referenced files from this skill directory as needed.
+  - Use this orchestrator for publishable drafts; use companion skills only when the user asks for drafting or review alone.
+  - Keep writer and reviewer roles separate.
+  - Do not browse or add public context unless the user explicitly asks for research-assisted mode.

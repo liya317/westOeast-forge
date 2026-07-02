@@ -1,0 +1,17 @@
+adapter:
+  platform: codex
+  entrypoint: SKILL.md
+  companion_skills:
+    - linkedin-editor-writer
+    - linkedin-editor-reviewer
+
+interface:
+  display_name: "LinkedIn Editor"
+  short_description: "Run a writer-reviewer pipeline for source-faithful English LinkedIn posts"
+  default_prompt: "Use $linkedin-editor to turn this Chinese B2B source into a reviewed English LinkedIn post."
+
+runtime_notes:
+  - Load SKILL.md first, then follow referenced files relative to this skill directory.
+  - Use the full pipeline when the draft may be published.
+  - Keep writer and reviewer roles separate; do not merge drafting and review into one hidden pass.
+  - Public research is off by default unless the user asks for research-assisted mode.

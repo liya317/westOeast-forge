@@ -23,7 +23,9 @@ Forge skills 把 B2B 出海营销中的判断，整理为可被 AI 调用的工�
 | Skill | 类型 | 状态 | 入口 |
 |---|---|---|---|
 | Skill Evaluator | 元能力 · 判断密度最高（建议门面） | 占位 | [`skill-evaluator/`](./skill-evaluator/) |
-| LinkedIn Writer | 内容转化 | 占位 | [`linkedin-writer/`](./linkedin-writer/) |
+| LinkedIn Editor | LinkedIn 改写工作流 | v0.1.0 candidate | [`linkedin-editor/`](./linkedin-editor/) |
+| LinkedIn Editor Writer | LinkedIn 改写子 skill | v0.1.0 candidate | [`linkedin-editor-writer/`](./linkedin-editor-writer/) |
+| LinkedIn Editor Reviewer | LinkedIn 审校子 skill | v0.1.0 candidate | [`linkedin-editor-reviewer/`](./linkedin-editor-reviewer/) |
 | Slogan Generator | 判断 / 生产混合 | 占位 | [`slogan-generator/`](./slogan-generator/) |
 
 未进首发的 skill 进入 **Coming next**，不用半成品占据第一屏。

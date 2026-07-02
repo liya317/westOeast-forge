@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Editor Reviewer"
+  short_description: "Strict LinkedIn draft review and blind testing"
+  default_prompt: "Use $linkedin-editor-reviewer to review LinkedIn drafts against source evidence and compare alternatives."

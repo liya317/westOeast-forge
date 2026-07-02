@@ -1,0 +1,14 @@
+adapter:
+  platform: codex
+  entrypoint: SKILL.md
+
+interface:
+  display_name: "LinkedIn Editor Writer"
+  short_description: "Draft source-faithful English LinkedIn posts from Chinese B2B sources"
+  default_prompt: "Use $linkedin-editor-writer to assess this Chinese B2B source, set the source ceiling, and draft one English LinkedIn post with proof requests and optional angles."
+
+runtime_notes:
+  - Load SKILL.md first, then follow referenced files relative to this skill directory.
+  - Source-only rewriting is the default.
+  - Missing proof becomes Proof Requests, not invented copy.
+  - Optional Angles must be source-supported and must not become a portfolio strategy.

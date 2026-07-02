@@ -1,0 +1,14 @@
+adapter:
+  platform: codex
+  entrypoint: SKILL.md
+
+interface:
+  display_name: "LinkedIn Editor Reviewer"
+  short_description: "Review English LinkedIn drafts for fact safety, reader pull, and source fit"
+  default_prompt: "Use $linkedin-editor-reviewer to review this LinkedIn draft against the source evidence."
+
+runtime_notes:
+  - Load SKILL.md first, then follow referenced files relative to this skill directory.
+  - Review first; rewrite only when explicitly asked.
+  - If no source is provided, mark Publish Safety as not assessable.
+  - Keep Publish Safety and Reader Pull separate.

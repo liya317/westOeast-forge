@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Editor Writer"
+  short_description: "Rewrite B2B sources with source, genre, and client-voice gates"
+  default_prompt: "Use $linkedin-editor-writer to assess this Chinese B2B source, decide its LinkedIn ceiling, route the genre and voice, then produce a client-facing English LinkedIn draft with concise internal evidence notes kept outside the post."

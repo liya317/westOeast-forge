@@ -1,0 +1,14 @@
+adapter:
+  platform: claude
+  entrypoint: SKILL.md
+
+interface:
+  display_name: "LinkedIn Editor Writer"
+  short_description: "Draft source-faithful English LinkedIn posts from Chinese B2B sources"
+  default_prompt: "Use the linkedin-editor-writer skill to assess this Chinese B2B source, set the source ceiling, and draft one English LinkedIn post with proof requests and optional angles."
+
+runtime_notes:
+  - Read SKILL.md first, then load referenced files from this skill directory as needed.
+  - Source-only rewriting is the default unless the user asks for research-assisted mode.
+  - Do not invent numbers, customers, outcomes, award names, or capabilities.
+  - Keep Evidence Notes, Craft Notes, Proof Requests, and Optional Angles outside the client draft.

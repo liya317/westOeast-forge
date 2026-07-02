@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Editor"
+  short_description: "Automated writer-reviewer repair workflow"
+  default_prompt: "Use $linkedin-editor to turn a Chinese B2B source into a reviewed, repaired LinkedIn post."
