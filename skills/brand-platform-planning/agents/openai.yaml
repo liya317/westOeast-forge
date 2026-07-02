@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Platform Planning"
+  short_description: "Build, repair, transcreate, and benchmark brand routes"
+  default_prompt: "Use $brand-platform-planning to classify this brief, set the language mode if Chinese/English/bilingual output matters, generate distinct brand, campaign, PR, or B2B GTM routes, transcreate slogans when needed, and recommend a proposal-ready output."

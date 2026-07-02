@@ -24,7 +24,7 @@ Forge skills 把 B2B 出海营销中的判断，整理为可被 AI 调用的工�
 |---|---|---|---|
 | Skill Evaluator | 元能力 · 判断密度最高（建议门面） | 占位 | [`skill-evaluator/`](./skill-evaluator/) |
 | LinkedIn Editor | LinkedIn 改写三件套 package | v0.1.0 candidate | [`linkedin-editor/`](./linkedin-editor/) |
-| Slogan Generator | 判断 / 生产混合 | 占位 | [`slogan-generator/`](./slogan-generator/) |
+| Brand Platform Planning | 品牌平台、campaign proposition 与 slogan routes 规划 | v1.0.1 | [`brand-platform-planning/`](./brand-platform-planning/) |
 
 未进首发的 skill 进入 **Coming next**，不用半成品占据第一屏。
 
