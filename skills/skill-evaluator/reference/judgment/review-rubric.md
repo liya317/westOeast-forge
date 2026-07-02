@@ -2,7 +2,7 @@
 
 - Knowledge layer: judgment
 - Last updated: 2026-07-02
-- Source: westOeast skill review practice and Skill Harness Alignment Draft v2
+- Source: westOeast skill review practice and Jun2026 Skill Standard
 
 ## Judgment Density
 

@@ -35,7 +35,7 @@ Evaluate whether a prompt, workflow, or skill draft is ready to become a reusabl
 
 ## Rules
 
-Use the v2 harness summary in `reference/methodology/harness-summary.md` for formal structure checks. Use `reference/judgment/review-rubric.md` for qualitative review of judgment density, semantic consistency, and knowledge specificity.
+Use the Jun2026 harness summary in `reference/methodology/harness-summary.md` for formal structure checks. Use `reference/judgment/review-rubric.md` for qualitative review of judgment density, semantic consistency, and knowledge specificity.
 
 ## Output
 

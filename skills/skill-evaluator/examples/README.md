@@ -1,3 +1,5 @@
 # Examples · Skill Evaluator
 
-🔴 待补。没有 examples 的 Skill 不予准入。
+Real sanitized examples can be added here when available.
+
+Examples are useful for users, but Jun2026 public-candidate review is gated by `tests/`, not by invented examples.

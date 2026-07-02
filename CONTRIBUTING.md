@@ -1,40 +1,91 @@
 # Contributing
 
-感谢你对 westOeast Forge 的兴趣。
+感谢你对 westOeast Forge 的兴趣。Forge 欢迎和 B2B 出海营销相关的 skill、example、方法论补充和问题反馈。
 
-Forge 欢迎和 B2B 出海营销相关的 skill、example、方法论补充和问题反馈。
+This file is the source of truth for contribution standards. The current skill standard is the **Jun2026 Skill Standard**.
 
-## 提交 Skill 的基本要求
+## What Makes A Forge Skill
 
-一个 Forge skill 应该满足：
+A Forge skill is not just a prompt. It should:
 
-1. 解决一个真实、反复出现的出海营销问题。
-2. 说明它比通用 prompt 多了什么判断。
-3. 包含至少一个脱敏 example。
-4. 不包含客户保密信息、未经授权的数据或可识别的内部材料。
-5. 能让使用者在 30 秒内判断它是否适合自己的场景。
+1. Solve a real, repeated B2B global marketing problem.
+2. Add judgment beyond a generic model response.
+3. Declare what inputs it needs and what output it produces.
+4. Include tests so quality can be checked.
+5. Protect customer data and internal westOeast know-how.
 
-## 推荐流程
+## Jun2026 Skill Standard
 
-1. 先开一个 Skill Proposal issue，说明你想解决的问题。
-2. 复制 `skills/_template/` 创建 skill 草稿。
-3. 补充 README、SKILL、references 和 examples。
-4. 提交 PR，并说明 public/internal 边界。
+Every public skill submission must include:
 
-详细说明见 [`docs/how-to-submit-a-skill.md`](./docs/how-to-submit-a-skill.md)。
+- `SKILL.md`
+- `README.md`
+- `SPEC.md`
+- `tests/` with at least 3 cases
+- At least 1 `typical` case and 1 `edge` case
+- Each test case has `input.md` and `expected.md`
 
-## 方法论修改
+`SKILL.md` must include frontmatter:
 
-`methodology/` 代表 westOeast 的核心方法论公开骨架。修改这部分需要更严格 review。建议先开 issue 讨论。
+- `name`
+- `description`
+- `version`
+- `author`
+- `ability_type`
+- `scene_type`
+- `ai_form`
+- `dependencies` when the skill references `reference/`, another skill, or an external tool
 
-## 脱敏原则
+`SKILL.md` must include these sections:
 
-请不要提交：
+- `Purpose`
+- `Inputs`
+- `Workflow`
+- `Rules`
+- `Output`
+- `Limitations`
 
-- 客户名称、内部数据、未公开商业信息
-- 可反推出客户身份的案例细节
-- 供应商、员工或合作伙伴的私人信息
-- 未获得授权的第三方材料全文
+Optional slots:
 
-更多说明见 [`docs/open-source-boundary.md`](./docs/open-source-boundary.md)。
+- `reference/`: include only when the Rules section depends on separate knowledge files. Referenced paths must exist.
+- `examples/`: strongly recommended for real sanitized examples, but do not invent examples just to fill the folder.
+- `assets/` and `scripts/`: include only when needed.
+- `reference-internal/`: for private knowledge only; do not publish customer data or full internal decision trees.
 
+Reference files must be Markdown or CSV. Each public reference file should state its knowledge layer, last updated date, and source.
+
+## How To Submit A Skill
+
+1. Open a Skill Proposal issue if the contribution is substantial.
+2. Copy `skills/_template/`.
+3. Rename the folder using kebab-case.
+4. Fill `README.md`, `SKILL.md`, `SPEC.md`, and `tests/`.
+5. Add `reference/` only if the skill needs separate rules or knowledge files.
+6. Add real sanitized examples only when available.
+7. Open a pull request and complete the skill checklist.
+
+## Review Criteria
+
+Maintainers review two kinds of rules:
+
+- Formal rules: required files, fields, sections, tests, naming, and referenced paths.
+- Quality rules: judgment density, semantic consistency, knowledge specificity, useful edge cases, and open-source safety.
+
+Public candidates must pass formal rules before deeper quality review.
+
+## Open Source Boundary
+
+Public version: teach how to think.  
+Internal version: preserve the full answer library.
+
+Do not submit:
+
+- Customer names, private data, or unpublished business information
+- Details that can reveal a customer identity by inference
+- Full client case libraries, deep decision trees, or internal reviewer notes
+- Supplier, employee, or partner private information
+- Full third-party materials without permission
+
+## Methodology Changes
+
+`methodology/` represents westOeast's public methodology skeleton. Changes there need stricter review. Please open an issue before making large edits.

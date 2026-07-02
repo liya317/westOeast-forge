@@ -1,5 +1,7 @@
 # Open Source Boundary
 
+The short version is also included in [`../CONTRIBUTING.md`](../CONTRIBUTING.md). This page keeps the boundary principle visible for reviewers.
+
 Forge is open, but not every part of westOeast's internal knowledge should be public.
 
 ## Core Rule
@@ -37,4 +39,3 @@ The public version is right if people say:
 It is too open if people can say:
 
 > I can now replace the project team with this material alone.
-

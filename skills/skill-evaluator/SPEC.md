@@ -8,7 +8,7 @@
 
 ## Required Structure
 
-- `SKILL.md` includes required v2 frontmatter and sections.
+- `SKILL.md` includes required Jun2026 frontmatter and sections.
 - `README.md` explains usage, fit, non-fit, and examples.
 - `reference/methodology/harness-summary.md` summarizes formal checks.
 - `reference/judgment/review-rubric.md` summarizes manual review criteria.
@@ -17,7 +17,7 @@
 ## Acceptance Criteria
 
 - Separates formal structure gaps from judgment-quality concerns.
-- Uses the v2 harness vocabulary consistently.
+- Uses the Jun2026 Skill Standard vocabulary consistently.
 - Identifies missing tests, missing frontmatter, and missing limitations.
 - Flags thin or generic judgment rules as a review risk.
 - Returns pass, conditional pass, or revise.

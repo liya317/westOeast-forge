@@ -16,3 +16,4 @@ labels: skill-proposal
 
 ## Can you provide a sanitized example?
 
+## What typical and edge cases should be tested?

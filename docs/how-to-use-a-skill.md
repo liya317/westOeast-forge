@@ -1,6 +1,6 @@
 # How to Use a Skill
 
-Each skill folder includes:
+Each skill folder usually includes:
 
 - `README.md`: human-facing explanation
 - `SKILL.md`: AI-agent-facing workflow
@@ -9,6 +9,8 @@ Each skill folder includes:
 - `examples/`: sanitized examples, when available
 - `tests/`: structured input and expected-output cases
 - `assets/`: optional templates or files
+
+Some entries, such as `skills/linkedin-editor/`, are packages that contain multiple child skills. Install or copy the whole package unless the README says otherwise.
 
 ## Basic Steps
 

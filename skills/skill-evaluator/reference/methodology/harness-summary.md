@@ -2,7 +2,7 @@
 
 - Knowledge layer: methodology
 - Last updated: 2026-07-02
-- Source: Skill Harness Alignment Draft v2, 2026-06-26
+- Source: Jun2026 Skill Standard
 
 ## Formal Checks
 

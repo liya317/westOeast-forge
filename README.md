@@ -22,20 +22,20 @@ westOeast Forge 是由 westOeast 发起的开源项目。我们把多年 B2B 出
 - 希望把 AI 用进 B2B marketing 工作流的从业者
 - 愿意共建出海营销 skills 的开发者、策略人和内容人
 
-## 如何使用一个 Skill
+## 如何使用 Skills
 
-每个 skill 是一个独立文件夹，包含 AI 指令、判断规则和脱敏示例。使用前，**下载整个 skill 文件夹**（不只是单个文件）。
+每个 skill 是一个可复制使用的工作流包，通常包含 AI 指令、判断规则、测试用例和可选示例。使用前，**下载整个 skill 文件夹或 package 文件夹**（不只是单个文件）。
 
 **路径 A：Claude.ai 网页版（无需代码）**
 
 1. 打开 skill 文件夹，复制 `SKILL.md` 的全部内容
 2. 进入 [Claude.ai](https://claude.ai) → 新建或打开一个 Project
-3. 在 Project 的 **Custom Instructions** 里粘贴内容
+3. 在 Project 的 **Custom Instructions** 里粘贴内容；如果该 skill 有 `reference/`，也把相关文件作为 Project knowledge 上传
 4. 在对话框输入你的实际素材，开始使用
 
 **路径 B：Claude Code CLI（开发者）**
 
-1. 把 skill 文件夹复制到 `~/.claude/skills/`
+1. 把 skill 文件夹或 package 里的子 skill 文件夹复制到 `~/.claude/skills/`
 2. 在终端运行 `claude`，直接调用对应 skill
 
 > Forge skills 不是最终答案，是可复用的判断工作流。输出结果仍需你结合业务场景判断。
@@ -59,13 +59,9 @@ westOeast Forge 是由 westOeast 发起的开源项目。我们把多年 B2B 出
 
 ## 如何贡献
 
-如果你想提交一个 skill，请先阅读：
+如果你想提交一个 skill，请先阅读 [`CONTRIBUTING.md`](./CONTRIBUTING.md)。这里是唯一的贡献标准入口，包含 Jun2026 Skill Standard。
 
-- [`CONTRIBUTING.md`](./CONTRIBUTING.md)
-- [`docs/how-to-submit-a-skill.md`](./docs/how-to-submit-a-skill.md)
-- [`docs/open-source-boundary.md`](./docs/open-source-boundary.md)
-
-一个好的 Forge skill 不只是 prompt。它应该包含真实场景、判断规则、脱敏 example，并能说明它比裸模型多了什么业务判断。
+一个好的 Forge skill 不只是 prompt。它必须有可检查的结构、测试用例、清楚的判断来源和公开/内部边界；脱敏 example 强烈建议提供，但没有真实素材时不要编造。
 
 ## License
 

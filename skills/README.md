@@ -32,8 +32,7 @@ Forge skills 把 B2B 出海营销中的判断，整理为可被 AI 调用的工�
 
 请复制 [`_template/`](./_template/) 作为起点，并阅读：
 
-- [`../docs/how-to-submit-a-skill.md`](../docs/how-to-submit-a-skill.md)
-- [`../docs/skill-review-standards.md`](../docs/skill-review-standards.md)
+- [`../CONTRIBUTING.md`](../CONTRIBUTING.md)
 
 ## 推荐结构
 

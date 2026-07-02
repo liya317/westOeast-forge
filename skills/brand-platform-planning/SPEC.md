@@ -1,6 +1,6 @@
 # SPEC — brand-platform-planning
 
-Acceptance spec for reviewers. Version 1.0.1. Standard: harness-alignment-draft-v2.
+Acceptance spec for reviewers. Version 1.0.1. Standard: Jun2026 Skill Standard.
 
 ## Pass Criteria
 
