@@ -1,4 +1,9 @@
 .DS_Store
+
+# Keep private skill judgment libraries out of public releases.
+/skills/*/reference-internal/
+!/skills/_template/reference-internal/
+!/skills/_template/reference-internal/**
 node_modules/
 *.log
 .env

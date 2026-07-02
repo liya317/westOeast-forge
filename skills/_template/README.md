@@ -20,5 +20,4 @@
 
 ## Examples
 
-至少链接一个脱敏 example。
-
+至少链接一个脱敏 example，并说明输入和输出。

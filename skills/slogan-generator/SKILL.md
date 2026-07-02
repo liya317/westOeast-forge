@@ -1,6 +1,13 @@
 ---
 name: slogan-generator
 description: Generate distinct B2B campaign slogan directions from a brief, source proof points, and message house logic, with checks for business tension, differentiation, and campaign usability.
+version: 0.1.0
+author: westOeast
+ability_type: content-generation
+scene_type: brand-strategy
+ai_form: skill
+dependencies:
+  - reference/judgment/rules.md
 ---
 
 # Slogan Generator
@@ -24,14 +31,12 @@ Generate slogan directions for B2B campaigns while preserving strategic tension,
 3. Generate multiple distinct slogan directions.
 4. Check whether directions are truly different.
 5. Stress-test each direction against campaign use cases.
-6. Recommend the strongest route and explain tradeoffs.
+6. If the brief lacks proof points, audience, or campaign context, ask for the missing input or label outputs as exploratory only.
+7. Recommend the strongest route and explain tradeoffs.
 
 ## Rules
 
-- Do not produce many variations of the same idea.
-- Do not use abstract claims without proof.
-- Do not optimize only for wordplay.
-- Explain why each direction is strategically different.
+Apply the judgment rules in `reference/judgment/rules.md`.
 
 ## Output
 
@@ -43,3 +48,8 @@ Return:
 - Campaign system implication
 - Risks or watchouts
 
+## Limitations
+
+- Not suitable for final legal approval or trademark clearance.
+- Not suitable when there are no source proof points or campaign constraints.
+- Not designed for B2C consumer taglines where memorability matters more than buyer relevance.

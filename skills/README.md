@@ -9,10 +9,11 @@ Forge skills 把 B2B 出海营销中的判断，整理为可被 AI 调用的工�
 - 适用场景和不适用场景
 - 输入要求
 - 判断规则或方法依据
-- 至少一个脱敏 example
+- 至少三个验证用 test cases
+- 建议提供一个脱敏 example
 - 可复用的输出格式
 
-> 🔴 **examples 是红线。** 没有 example 的 skill 等于只交付了 prompt，没交付判断，不予准入。
+> 🔴 **tests 是红线。** `examples/` 用来展示真实效果，`tests/` 用来验证 skill 是否达标。没有结构化测试的 skill 不予准入。
 
 ## 首批 Skills
 
@@ -40,8 +41,10 @@ Forge skills 把 B2B 出海营销中的判断，整理为可被 AI 调用的工�
 skills/<skill-name>/
 ├── README.md
 ├── SKILL.md
-├── references/
-├── examples/      # 🔴 不可为空
-├── assets/
+├── SPEC.md
+├── reference/     # optional slot; required when SKILL.md references it
+├── examples/      # strongly recommended for GitHub publication
+├── tests/         # 🔴 at least 3 cases with input + expected
+├── assets/        # optional
 └── scripts/       # 可选：有可执行逻辑时才需要
 ```

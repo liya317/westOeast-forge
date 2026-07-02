@@ -29,8 +29,10 @@ At minimum, include:
 
 - `README.md`
 - `SKILL.md`
-- one file in `references/`
-- one sanitized example in `examples/`
+- `SPEC.md`
+- `tests/` with at least three cases
+- `reference/` files only when the skill's Rules section depends on them
+- one sanitized example in `examples/` when real material is available
 
 ## 4. Explain the Judgment
 
@@ -47,6 +49,6 @@ Your PR should include:
 
 - Problem solved
 - Target user
-- Example included
+- Tests included
+- Example included, or a note explaining why no real example is available yet
 - Public/internal boundary notes
-

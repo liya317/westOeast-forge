@@ -1,5 +1,9 @@
 # LinkedIn Writer Rules
 
+- Knowledge layer: judgment
+- Last updated: 2026-07-02
+- Source: westOeast B2B outbound content review practice
+
 ## Fact Discipline
 
 Facts must come from the source material. If the source does not provide a number, example, quote, or product claim, do not add it.
@@ -19,4 +23,3 @@ Avoid removing the company or brand role in the name of sounding less promotiona
 ## Tone
 
 Prefer clear, specific language. Avoid generic claims such as "empowering global growth" unless the source proves what that means.
-

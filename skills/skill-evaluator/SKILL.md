@@ -1,22 +1,55 @@
+---
+name: skill-evaluator
+description: Evaluate whether a proposed skill meets the westOeast skill harness standards for structure, judgment density, testing, and open-source readiness.
+version: 0.1.0
+author: westOeast
+ability_type: strategy-consulting
+scene_type: skill-development
+ai_form: skill
+dependencies:
+  - reference/methodology/harness-summary.md
+  - reference/judgment/review-rubric.md
+---
+
 # Skill Evaluator
-**评估一个 Skill 是否达到 westOeast 标准**
 
-> ⚠️ 占位框架。正文待样例确认后填充。
+## Purpose
 
-## 何时用 · When to use
+Evaluate whether a prompt, workflow, or skill draft is ready to become a reusable westOeast skill.
 
-当你想判断一个 prompt / workflow 是否值得沉淀为可复用、可公开的 Skill 时。
+## Inputs
 
-## 它注入了什么 westOeast 判断
+- Skill draft or folder path
+- Intended user and use case
+- Any available examples or tests
+- Publication goal: internal use, GitHub release, or client-facing delivery
 
-把"一个 Skill 够不够格"这件隐性判断显性化为可检验的维度——
-判断密度、是否高价值高频、显性化难度、传播与贡献潜力。
+## Workflow
 
-## 怎么调用 · How to use
+1. Check whether the input is a reusable skill candidate or only a one-off prompt.
+2. Review required structure against `reference/methodology/harness-summary.md`.
+3. Review judgment density against `reference/judgment/review-rubric.md`.
+4. Identify missing fields, missing tests, unclear boundaries, and open-source risk.
+5. If the draft is incomplete, return a gap report instead of scoring unsupported areas.
+6. Recommend pass, conditional pass, or revise.
 
-输入一个 Skill 的描述或草稿，输出按四个维度的评估与改进建议。
-*（具体实现待填充。）*
+## Rules
 
-## 关联方法论
+Use the v2 harness summary in `reference/methodology/harness-summary.md` for formal structure checks. Use `reference/judgment/review-rubric.md` for qualitative review of judgment density, semantic consistency, and knowledge specificity.
 
-- 对应 [skills/README.md](../README.md) 的评分维度
+## Output
+
+Return:
+
+- Structure compliance summary
+- Missing harness items
+- Judgment density notes
+- Open-source boundary risks
+- Test coverage gaps
+- Recommendation: pass, conditional pass, or revise
+
+## Limitations
+
+- Does not replace human review for business judgment quality.
+- Does not run automated model-vs-skill benchmarks by itself.
+- Cannot verify private customer examples unless the user provides sanitized evidence.

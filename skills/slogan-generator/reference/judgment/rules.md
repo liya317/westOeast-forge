@@ -1,5 +1,9 @@
 # Slogan Generator Rules
 
+- Knowledge layer: judgment
+- Last updated: 2026-07-02
+- Source: westOeast B2B campaign naming and message-house practice
+
 ## Direction Independence
 
 Two slogan directions should differ on at least three of these dimensions:
@@ -25,4 +29,3 @@ If it only works as a pretty line, it is not strong enough.
 ## B2B Constraint
 
 B2B slogans need to carry proof and decision relevance. Avoid lines that sound elegant but do not help a buyer understand why the brand matters.
-
