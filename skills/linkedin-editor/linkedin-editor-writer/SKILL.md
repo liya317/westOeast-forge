@@ -87,7 +87,7 @@ Return these sections unless the user requests another shape. Keep internal note
 ## Limitations
 
 - Does not replace a final human review before publication.
-- Does not guarantee LinkedIn performance or engagement.
+- Does not claim LinkedIn metrics will improve or treat engagement as a proven outcome.
 - Does not turn thin source material into deep thought leadership.
 - Does not use public research unless the user explicitly asks for or approves research-assisted mode.
 - Not built for consumer or B2C viral social posts.

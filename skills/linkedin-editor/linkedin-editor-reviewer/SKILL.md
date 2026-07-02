@@ -85,7 +85,7 @@ For A/B or regression review, return:
 
 ## Rules
 
-- Do not claim a draft will perform better on LinkedIn without real performance data.
+- Do not infer LinkedIn metric improvement without real performance data.
 - Do not let natural-sounding writing hide unsupported facts.
 - Do not punish a draft for missing data the source never provided; mark the source ceiling instead.
 - Do not invent source evidence while reviewing.
@@ -99,6 +99,6 @@ For A/B or regression review, return:
 
 - Cannot assess factual publish safety without source material or reliable evidence notes.
 - Does not replace legal, regulatory, financial, medical, or certification review.
-- Does not predict real LinkedIn performance.
+- Does not claim future LinkedIn metric improvement.
 - Does not rewrite the post unless the user explicitly asks for a revised draft.
 - Does not force one overall winner when reader appeal and publish safety conflict.

@@ -1,21 +1,32 @@
 # LinkedIn Editor Writer
 
-Draft one English LinkedIn feed post from Chinese B2B marketing source material while staying inside the source evidence.
+先判断一份中文 B2B 源文能诚实支撑什么，再写一篇英文 LinkedIn 初稿。
 
-## How to use
+LinkedIn Editor Writer drafts one English LinkedIn post from Chinese B2B source material after setting the source ceiling.
 
-1. Provide one B2B source, pasted as text or referenced as a file path.
-2. State whether the task is source-only or research-assisted. Source-only is the default.
-3. Ask the writer to produce a LinkedIn draft with Source Ceiling, Evidence Notes, Craft Notes, Proof Requests, and Optional Angles.
+## 什么时候单独用它
 
-## When to use / not use
+如果你只是想先看“这份材料能怎么写”，还不需要完整审稿，可以单独用 writer。
 
-Use this for articles, PR announcements, product brochures, event recaps, case studies, and thought-leadership drafts that need one English LinkedIn post.
+Use it alone when you want a first draft and source-supported directions before running the full review pipeline.
 
-Do not use it to invent unsupported proof, guarantee engagement, replace final human review, or turn thin material into deep thought leadership.
+```text
+Use $linkedin-editor-writer to draft from this source.
+```
 
-## Example
+## 它会返回什么
 
-Input: a Chinese product brochure with several capabilities, target markets, and unsupported marketing superlatives.
+- **Source Ceiling**: 源文最多能写到什么程度
+- **Client Draft**: 英文 LinkedIn 初稿
+- **Evidence Notes**: 用了哪些源文事实，避开了哪些 unsupported claims
+- **Craft Notes**: 用了哪些 source-supported 写法
+- **Proof Requests**: 想写得更强还缺什么证据
+- **Optional Angles**: 其他可行写法
 
-Output: one English LinkedIn post that uses only source-supported claims, drops unsupported superlatives, and lists what proof would make the post stronger.
+## 它不做什么
+
+它不会替你编数字、客户、结果、奖项英文名或产品能力。  
+它不会默认上网补资料。  
+它不保证 LinkedIn 数据会更好。  
+
+It does not invent proof, browse by default, or claim LinkedIn metrics will improve.

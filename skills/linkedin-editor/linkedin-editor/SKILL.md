@@ -93,6 +93,6 @@ This skill is an orchestrator; the domain judgment lives in its companion skills
 - Does not outperform an expert human English writer; it improves on a naked LLM prompt, not on a strong human draft.
 - Does not invent claims, numbers, customers, outcomes, or award names beyond what the source supports.
 - Does not turn thin source material into deep thought leadership; thin sources get the best honest version within their genre.
-- Does not judge real market performance or guarantee engagement.
+- Does not claim LinkedIn metrics will improve or judge real market performance.
 - Does not replace final human review before publication.
 - Not built for consumer or B2C viral social posts.
