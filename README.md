@@ -52,9 +52,7 @@ westOeast Forge 是由 westOeast 发起的开源项目。我们把多年 B2B 出
 
 | Skill | 做什么 | 入口 |
 |---|---|---|
-| LinkedIn Editor | 将中文 B2B 出海内容改写、审校并修复为英文 LinkedIn feed post | [`skills/linkedin-editor/`](./skills/linkedin-editor/) |
-| LinkedIn Editor Writer | LinkedIn 改写子 skill，负责 source-faithful 英文草稿 | [`skills/linkedin-editor-writer/`](./skills/linkedin-editor-writer/) |
-| LinkedIn Editor Reviewer | LinkedIn 审校子 skill，负责 publish safety、reader pull 和 repair plan | [`skills/linkedin-editor-reviewer/`](./skills/linkedin-editor-reviewer/) |
+| LinkedIn Editor | 三件套 package：改写、审校并修复中文 B2B 出海内容为英文 LinkedIn feed post | [`skills/linkedin-editor/`](./skills/linkedin-editor/) |
 | Slogan Generator | 基于 B2B message house 逻辑生成 campaign slogan 与方向 | [`skills/slogan-generator/`](./skills/slogan-generator/) |
 
 更多 skills 会逐步开放。也欢迎提交你的出海营销 skill idea。

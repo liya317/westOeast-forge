@@ -1,46 +1,38 @@
-# LinkedIn Editor
+# LinkedIn Editor Skill Package
 
-Turn Chinese B2B marketing material into one clear, source-faithful English LinkedIn post — readable, but never fabricated. This is the **orchestrator**: it runs the writer and the independent reviewer for you, with a bounded repair limit, and returns a reviewed, repaired post plus a short change log.
+LinkedIn Editor is a three-skill package for turning Chinese B2B marketing source material into a reviewed English LinkedIn post.
 
-## What it does
+## Package Contents
 
-`linkedin-editor` sequences two companion skills so you do not have to invoke them by hand:
-
-`Writer draft → Reviewer repair plan → Writer exact local fix → Reviewer final check → Delivery`
-
-- Stays close to the source; no invented numbers, customers, outcomes, award names, or narrowed categories.
-- Keeps useful specifics instead of flattening everything into generic marketing language.
-- Separates **Publish Safety** (is it safe to post?) from **Reader Pull** (is it engaging?), and never ships a fact-safety failure.
-
-## What it does not do
-
-It does not outperform an expert human writer, invent claims the source cannot support, turn thin material into deep thought leadership, judge real market performance, or replace final human review. It improves on the realistic default — a marketer using a naked LLM with no source-safety guardrails — not on a strong human draft.
-
-## How to use
-
-1. Drop the three `skills/` folders (`linkedin-editor`, `linkedin-editor-writer`, `linkedin-editor-reviewer`) into your agent platform's skills directory.
-2. Point `linkedin-editor` at a Chinese B2B source and ask for a reviewed, repaired English LinkedIn post.
-3. You get back: final draft, source ceiling, review summary (Publish Safety / Reader Pull / Genre Fit), repair log, and optional alternate angles when the source supports them.
-
-## Which entry to use
-
-| Situation | Use | Result |
+| Skill | Role | Path |
 |---|---|---|
-| You have a Chinese B2B source and want one publishable English LinkedIn post | `linkedin-editor` | Full pipeline: final draft, source ceiling, review summary, repair log, proof requests, optional angles |
-| You already have an English draft and want to check whether it overclaims | `linkedin-editor-reviewer` | Publish-safety review, issue list, proof requests, bounded repair plan |
-| You want a first draft and source-supported directions before full review | `linkedin-editor-writer` | Draft, evidence notes, craft notes, proof requests, optional angles |
-| The source is thin, such as an award note or product announcement | `linkedin-editor` | A modest honest version plus the limits of what the source can support |
-| You want public context added | Ask for `research-assisted mode` | Public context can add background, but cannot prove the client's own results |
+| LinkedIn Editor | Orchestrates writer, reviewer, repair, and final check | [`linkedin-editor/`](./linkedin-editor/) |
+| LinkedIn Editor Writer | Drafts source-faithful English LinkedIn posts | [`linkedin-editor-writer/`](./linkedin-editor-writer/) |
+| LinkedIn Editor Reviewer | Reviews publish safety, reader pull, and repair needs | [`linkedin-editor-reviewer/`](./linkedin-editor-reviewer/) |
 
-Use the full `linkedin-editor` pipeline when the draft may be published. Use the standalone writer or reviewer when you only need one side of the workflow.
+## How To Install
 
-## When to use / not use
+Install the whole package folder, not only one child skill. The three skills are designed to work together.
 
-- **Use** for: articles, PR announcements, trade-show recaps, product cases, brochures, thought-leadership drafts → one English LinkedIn feed post.
-- **Not for**: consumer/B2C viral posts, carousels or images, multi-post series, or judging which message will actually perform in-market.
+```text
+linkedin-editor/
+├── linkedin-editor/
+├── linkedin-editor-writer/
+└── linkedin-editor-reviewer/
+```
 
-## Example
+If your agent platform requires flat skill folders, copy the three child folders together into that platform's skills directory.
 
-**Input:** a 2,000-character Chinese cross-border-payments brochure, full of capability lists and marketing superlatives.
+## How To Use
 
-**Output:** one English LinkedIn post that leads with a concrete, source-supported angle, keeps the real specifics (markets served, what the product does), drops the unsupported superlatives, and carries a review summary confirming zero fabrication. Repair log: 1 round, one over-claim trimmed.
+Use the orchestrator for normal publishing work:
+
+```text
+Use linkedin-editor to turn this Chinese B2B source into a reviewed English LinkedIn post.
+Source-only mode.
+Target audience: overseas distributors and operations leaders.
+
+[paste source]
+```
+
+Use `linkedin-editor-writer` only when you need a first draft. Use `linkedin-editor-reviewer` only when you already have a draft and want a stricter source-faithfulness review.
