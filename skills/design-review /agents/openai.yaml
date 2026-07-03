@@ -1,0 +1,7 @@
+interface:
+  display_name: "Design Review"
+  short_description: "Turn B2B design feedback into tool-ready briefs"
+  default_prompt: "Use $design-review to translate this B2B marketing design feedback into a business-aware, tool-ready revision brief."
+
+policy:
+  allow_implicit_invocation: true
